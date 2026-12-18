@@ -23,10 +23,10 @@ Each example script has two modes. Run `train` first, then `sample`:
 
 ```bash
 # 1) train the velocity / reaction fields of every JKO step and save them
-CUDA_VISIBLE_DEVICES=0 python example_shifted_8_modes.py --mode train
+python example_shifted_8_modes.py --mode train
 
 # 2) load the trained fields, draw samples and evaluate them
-CUDA_VISIBLE_DEVICES=0 python example_shifted_8_modes.py --mode sample
+python example_shifted_8_modes.py --mode sample
 ```
 
 - **Train mode** saves one checkpoint per JKO step to `./example_small/<Name>/<Name>_field_<k>.pt`.
